@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+ariadne
+websockets
+httpx
